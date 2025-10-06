@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nikita Gandhi — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name — Web Developer & Designer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#97a0b3;
+      --accent:#7c3aed;
+      --glass: rgba(255,255,255,0.04);
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      background: radial-gradient(1000px 600px at 10% 10%, rgba(124,58,237,0.06), transparent),
+                  linear-gradient(180deg,#071026 0%, var(--bg) 100%);
+      color:#e6eef8;
+      line-height:1.45;
+      padding:32px;
+    }
+
+    .container{max-width:1100px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#2dd4bf);display:grid;place-items:center;font-weight:800;color:white;font-size:18px;box-shadow:0 6px 20px rgba(124,58,237,0.12)
+    }
+    nav{display:flex;gap:18px;align-items:center}
+    a.btn{padding:8px 14px;border-radius:999px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);text-decoration:none;font-weight:600}
+    a.btn.primary{background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;border:0}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;margin-bottom:36px}
+    .intro{padding:28px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:16px;box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:0.6px}
+    h1{margin:10px 0 6px;font-size:34px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+
+    .profile{background:var(--card);padding:18px;border-radius:14px;backdrop-filter: blur(6px);}
+    .avatar{width:84px;height:84px;border-radius:12px;background:linear-gradient(180deg,#111827,#0b1220);display:inline-block}
+    .meta{margin-left:14px}
+    .meta h3{margin:0 0 6px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .pill{padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--muted);font-weight:600;font-size:13px}
+
+    .section{margin-bottom:34px}
+    .section h2{margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px}
+    .card p{color:var(--muted);margin:0 0 12px}
+    .card .tags{display:flex;gap:8px;flex-wrap:wrap}
+
+    footer{display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted)}
+
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      body{padding:18px}
+      .grid{grid-template-columns:1fr}
+      nav{display:none}
+    }
+
+    .project-thumb{height:120px;border-radius:10px;background:linear-gradient(135deg,rgba(124,58,237,0.12),rgba(6,182,212,0.08));display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">NG</div>
+        <div>
+          <div style="font-weight:700">Nikita Gandhi</div>
+          <div style="font-size:13px;color:var(--muted)">Web Developer • Graphic Designer • Java Developer</div>
+        </div>
+      </div>
+
+      <nav>
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <div class="eyebrow">Hello, I'm Nikita</div>
+          <h1>Welcome to my world</h1>
+          <p class="lead">IT Graduate and Full-Stack Developer proficient in Java and JavaScript. Experienced in data analysis and UI/UX design, developing intelligent, community-impact systems such as garbage detection, apps for the visually impaired. Eager to contribute to innovative and accessible software in a dynamic team environment.
+</p>
+
+          <div style="display:flex;gap:12px;align-items:center;margin-top:14px">
+            <a class="btn primary" href="#projects">See my work</a>
+            <a class="btn" href="#contact">Hire me</a>
+          </div>
+
+          <div style="margin-top:18px">
+            <strong>Featured:</strong>
+            <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+              <div class="pill">HTML/CSS</div>
+              <div class="pill">JavaScript</div>
+              <div class="pill">Java</div>
+              <div class="pill">PowerBI</div>
+              <div class="pill">Figma</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile">
+          <div style="display:flex;align-items:center">
+           
+            <div class="meta">
+              <h1><i>Nikita Gandhi</i></h1>
+              <div style="font-size:13px;color:var(--muted)">Java Developer & Graphic Designer</div>
+            </div>
+          </div>
+
+          <div class="skills">
+            <div class="pill">HTML</div>
+            <div class="pill">CSS</div>
+            <div class="pill">JavaScript</div>
+            <div class="pill">Java</div>
+            <div class="pill">Figma</div>
+            <div class="pill">MySQL</div>
+            <div class="pill">PowerBI</div>
+          </div>
+
+          <div style="margin-top:16px;font-size:14px;color:var(--muted)">
+            <strong>Location:</strong> India<br>
+            <strong>Open to:</strong> Freelance / Full-time
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>My Work</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="garbage bin.jpg" alt="garbage" style="width:100%;border-radius:10px;margin-bottom:10px">
+            <h3>Garbage Detection and Reporting System</h3>
+            <p>Built an AI-powered waste detection system to identify garbage in real-time using image processing.
+Automated reporting for municipal authorities to streamline waste management.</p>
+            <div class="tags"><span class="pill">Python</span><span class="pill">OpenCV</span><span class="pill">HTML/CSS</span></div>
+          </article>
+
+          <article class="card">
+            <img src="31221997_7802638.jpg" alt="garbage" style="width:100%;border-radius:10px;margin-bottom:10px">
+            
+            <h3>Drishti – Application for the Visually Impaired
+</h3>
+            <p>Developed an Android app using voice assistance and GPS for finding nearby resources like hospitals etc
+Used Android Studio with frontend technologies (HTML, CSS, JavaScript).
+</p>
+            <div class="tags"><span class="pill">Android</span><span class="pill">Java</span><span class="pill">HTML/CSS</span></div>
+          </article>
+
+          <article class="card">
+             <img src="stry.jpg" alt="garbage" style="width:100%;border-radius:10px;margin-bottom:10px">
+            <h3>Inkspire - Stationery that inspires creativity</h3>
+            <p>E-Stationery Delivery Application providing a competitive one-day delivery service. Designed and implemented core features to optimize inventory tracking and accelerate the fulfillment workflow.</p>
+            <div class="tags"><span class="pill">Java & technologies</span><span class="pill">Angular</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h2>About me</h2>
+        <div class="card" style="display:flex;gap:18px;align-items:flex-start">
+          <div style="flex:1">
+            <p style="color:var(--muted)">I am a Full-Stack Developer, Data Analyst and UI/UX Designer who is focused on delivering applications that are highly functional, visually appealing and deeply optimized by data insights.</p>
+            <h3>My Skills</h3>
+            <ul style="color:var(--muted);margin-top:8px">
+              
+              <li>Design tools: Figma, Illustrator & Canva</li>
+              <li>Frontend: HTML, CSS, JavaScript</li>
+              <li>Backend: Java, MySQL</li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="card" style="color:var(--muted);padding:20px">
+          <strong>Get in touch</strong>
+          <div style="margin-top:10px">Email:<a href="mailto:you@domain.com">nikitagandhi683@gmail.com</a></div>
+          <div style="margin-top:10px">LinkedIn:<a href="https://www.linkedin.com/in/nikita-gandhi-83b189251/">linkedin.com/in/nikita-gandhi</a></div>
+          <div style="margin-top:10px">GitHub:<a href="https://github.com/nikitagandhi683">https://github.com/nikitagandhi683</a></div>
+          <div style="margin-top:10px">Behance:<a href="https://www.behance.net/nikitagandhi7">https://www.behance.net/nikitagandhi7</a></div>
+          <div style="margin-top:6px">LinkedIn • GitHub • Behance</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+        <div>© <span id="year"></span> Nikita Gandhi. All rights reserved.</div>
+        <div class="contact">Designed & Developed by Nikita Gandhi</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
